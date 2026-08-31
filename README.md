@@ -56,15 +56,6 @@ A C++17 distributed key-value store, built to extend the systems-engineering foc
 
 <br/>
 
-## 📊 GitHub Stats
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=niharikakanithi9-lab&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=4ADE80&icon_color=4ADE80&text_color=C9D1D9"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=niharikakanithi9-lab&theme=dark&hide_border=true&background=0D1117&ring=4ADE80&fire=4ADE80&currStreakLabel=4ADE80"/>
-</div>
-
-<br/>
-
 <div align="center">
 
 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/niharika-kanithi-a6676439b) · [Portfolio](https://nk-beta-eight.vercel.app/)
