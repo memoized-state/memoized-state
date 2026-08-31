@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1B2A1F&height=220&section=header&text=Niharika%20K&fontSize=55&fontColor=4ADE80&fontAlignY=38&desc=Systems%20Engineer%20%7C%20C%2B%2B%20%7C%20Performance%20Computing&descAlignY=58&descSize=18&descColor=C9D1D9" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1B2A1F&height=220&section=header&text=Niharika%20K&fontSize=55&fontColor=4ADE80&fontAlignY=38&desc=Software%20Engineer%20%7C%20SWE%2FSDE%20%7C%20ML%2FAI&descAlignY=58&descSize=18&descColor=C9D1D9" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Building+high-performance+systems+in+C%2B%2B;AVX2+%2F+FMA+SIMD+%7C+Zero-allocation+runtimes;HNSW+%7C+GEMM+%7C+Compute+Graphs+from+scratch;Open+to+SWE+%2F+Systems+Internships+2027&font=Fira+Code&center=true&width=750&height=50&color=4ADE80&vCenter=true&size=22&pause=2000"/>
+<img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineering+student+%40+VIT+Chennai;C%2B%2B+%7C+Python+%7C+building+real+systems;Into+ML+%2F+AI+as+much+as+backend;Open+to+SWE+%2F+SDE+Internships&font=Fira+Code&center=true&width=750&height=50&color=4ADE80&vCenter=true&size=22&pause=2000"/>
 
 <br/>
 
@@ -18,7 +18,7 @@
 
 ## 🧬 About Me
 
-Systems-focused Software Engineering student building high-performance C++ applications from the ground up — comfortable working close to the metal with AVX2/FMA SIMD intrinsics, cache-aware memory layouts, zero-allocation runtimes, and multithreaded design. Every optimization gets backed by a benchmark: my ANN search engine hits **99.6% Recall@10 with a ~100× brute-force speedup**. Currently building out distributed systems chops while chasing systems-level SWE internships at top tech companies.
+Software Engineering student who likes building things end-to-end — from performance-critical C++ to full-stack apps to ML. My projects range from low-level systems work to real-time platforms, and I'm just as interested in the ML/AI side of engineering as I am in backend/software roles. Currently looking for SWE/SDE internships (and ML-adjacent ones too).
 
 ## 🎓 Education
 
@@ -29,30 +29,37 @@ Systems-focused Software Engineering student building high-performance C++ appli
 
 ### [ANNE](https://github.com/niharikakanithi9-lab) — Approximate Nearest-Neighbor Search Engine
 A C++17 ANN search engine built with HNSW and AVX2/FMA SIMD intrinsics.
-- 🎯 **99.6% Recall@10** on 1M SIFT vectors
-- ⚡ **~100× speedup** over brute-force, **4.9× speedup** from FMA/AVX2 vectorization
+- 🎯 99.6% Recall@10 on 1M SIFT vectors, matching production libraries like Faiss
+- ⚡ 100× speedup over brute-force search, 4.9× speedup from AVX2 SIMD kernels
 - ✅ 45 Google Tests + CI pipeline
 
-### [KVFlow](https://github.com/niharikakanithi9-lab) — Distributed In-Memory Key-Value Store
-A C++17 distributed key-value store, built to extend the systems-engineering focus of ANNE.
-- 🧱 Phase 1 complete — core store + 18 passing Google Tests
-- 🔜 Actively in development as my next major systems project
+### [NeuralRT](https://github.com/niharikakanithi9-lab) — High-Performance Inference Engine
+A zero-dependency neural network inference runtime built from scratch in C++17.
+- 🧱 Custom tensor abstractions, GEMM/Linear/ReLU operators, static graph executor
+- ⚡ 2.7×–7.3× matmul throughput improvement via AVX2+FMA SIMD GEMM kernels
+- ✅ 48 tests across 13 suites
+
+### [ResQNet](https://github.com/niharikakanithi9-lab) — Real-Time Disaster Response Platform
+A full-stack emergency response platform with role-based access for citizens, volunteers, and authorities.
+- 📍 Real-time GPS SOS dispatch with live map tracking (Leaflet.js)
+- 🏥 Dynamic safe-zone markers (hospitals, police, fire stations, relief camps)
+- 🔔 Near-real-time alerting across multiple frontend portals
 
 <br/>
 
 ## 🛠️ Tech Stack
 
 **Languages**
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
-**Systems & Tooling**
-![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GoogleCloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+**Tools & Infrastructure**
+![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 
 **ML / Data**
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
 **Databases**
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 
 <br/>
 
