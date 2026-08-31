@@ -6,10 +6,11 @@
 
 <br/>
 
-<a href="https://github.com/niharikakanithi9-lab"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=4ADE80" /></a>
+<a href="https://github.com/memoized-state"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=4ADE80" /></a>
 <a href="https://www.linkedin.com/in/niharika-kanithi-a6676439b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=4ADE80" /></a>
 <a href="https://nk-beta-eight.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=4ADE80" /></a>
 <a href="https://leetcode.com/u/niharikakanithi/"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=4ADE80" /></a>
+<a href="https://codeforces.com/profile/thissopeakbro"><img src="https://img.shields.io/badge/Codeforces-0D1117?style=for-the-badge&logo=codeforces&logoColor=4ADE80" /></a>
 <a href="https://www.codechef.com/users/clean_coast_27"><img src="https://img.shields.io/badge/CodeChef-0D1117?style=for-the-badge&logo=codechef&logoColor=4ADE80" /></a>
 
 </div>
@@ -27,19 +28,19 @@ Software Engineering student who likes building things end-to-end — from perfo
 
 ## 🚀 Featured Projects
 
-### [ANNE](https://github.com/niharikakanithi9-lab) — Approximate Nearest-Neighbor Search Engine
+### [ANNE](https://github.com/memoized-state/ANNE) — Approximate Nearest-Neighbor Search Engine
 A C++17 ANN search engine built with HNSW and AVX2/FMA SIMD intrinsics.
 - 🎯 99.6% Recall@10 on 1M SIFT vectors, matching production libraries like Faiss
 - ⚡ 100× speedup over brute-force search, 4.9× speedup from AVX2 SIMD kernels
 - ✅ 45 Google Tests + CI pipeline
 
-### [NeuralRT](https://github.com/niharikakanithi9-lab) — High-Performance Inference Engine
+### [NeuralRT](https://github.com/memoized-state/NeuralRT) — High-Performance Inference Engine
 A zero-dependency neural network inference runtime built from scratch in C++17.
 - 🧱 Custom tensor abstractions, GEMM/Linear/ReLU operators, static graph executor
 - ⚡ 2.7×–7.3× matmul throughput improvement via AVX2+FMA SIMD GEMM kernels
 - ✅ 48 tests across 13 suites
 
-### [ResQNet](https://github.com/niharikakanithi9-lab) — Real-Time Disaster Response Platform
+### [ResQNet](https://github.com/memoized-state/ResQNet) — Real-Time Disaster Response Platform
 A full-stack emergency response platform with role-based access for citizens, volunteers, and authorities.
 - 📍 Real-time GPS SOS dispatch with live map tracking (Leaflet.js)
 - 🏥 Dynamic safe-zone markers (hospitals, police, fire stations, relief camps)
